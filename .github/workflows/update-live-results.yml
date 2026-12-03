@@ -1,1 +1,33 @@
-
+name: Update live election results
+on:
+  schedule:
+    - cron: '*/15 * * * *'          # every 15 min (GitHub's practical minimum is ~5). Slow it down (e.g. '0 */6 * * *') outside election periods.
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'Run one source only (slnec | wikipedia). Empty = both.'
+        required: false
+        default: ''
+permissions:
+  contents: write
+concurrency:
+  group: live-results
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Unit tests (parsers + fallback chain)
+        run: npm test
+      - name: Fetch, validate, normalize
+        run: node scripts/update-data.mjs ${{ github.event.inputs.only && format('--only={0}', github.event.inputs.only) || '' }}
+      - name: Commit if changed
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/live-results.json
+          git diff --cached --quiet || (git commit -m "data: live results sync $(date -u +%FT%TZ)" && git pull --rebase -q && git push)
