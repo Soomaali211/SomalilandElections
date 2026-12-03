@@ -1,0 +1,16 @@
+{
+  "name": "somaliland-elections",
+  "version": "6.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Falanqaynta Doorashooyinka Somaliland — live data pipeline (SLNEC + Wikipedia)",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "update": "node scripts/update-data.mjs",
+    "update:wikipedia": "node scripts/update-data.mjs --only=wikipedia",
+    "update:slnec": "node scripts/update-data.mjs --only=slnec",
+    "test": "node --test"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
