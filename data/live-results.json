@@ -1,1 +1,731 @@
-
+{
+  "schemaVersion": 1,
+  "election": {
+    "id": "LIVE",
+    "name": "Live — 2024 Presidential",
+    "year": 2024,
+    "type": "Madaxweyne",
+    "date": "2024-11-13"
+  },
+  "lastUpdated": "2026-12-03T01:24:15.658Z",
+  "syncStatus": "cached_fallback",
+  "sourceAttribution": {
+    "primary": {
+      "kind": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2024_Somaliland_presidential_election"
+    },
+    "urls": [
+      "https://en.wikipedia.org/wiki/2024_Somaliland_presidential_election"
+    ],
+    "documents": [],
+    "verification": "unverified",
+    "note": "Seed snapshot from Wikipedia table (2024 Presidential) — replaced on first successful sync"
+  },
+  "nationalSummary": {
+    "totalVotesCounted": 638126,
+    "validVotes": 638126,
+    "invalidVotes": 10037,
+    "totalVotesCast": 648163,
+    "registeredVoters": 1227048,
+    "turnoutPct": 52.82,
+    "reportingPct": 81.82,
+    "districtsReporting": 18,
+    "districtsTotal": 22,
+    "regionsReporting": 6,
+    "regionsTotal": 6
+  },
+  "candidates": [
+    {
+      "name": "Abdirahman Mohamed Abdullahi",
+      "party": "Waddani",
+      "color": "#f97316",
+      "votes": 407908,
+      "percentage": 63.92,
+      "trend": "new"
+    },
+    {
+      "name": "Muse Bihi Abdi",
+      "party": "Kulmiye",
+      "color": "#16a34a",
+      "votes": 225519,
+      "percentage": 35.34,
+      "trend": "new"
+    },
+    {
+      "name": "Faysal Ali Warabe",
+      "party": "UCID",
+      "color": "#2563eb",
+      "votes": 4699,
+      "percentage": 0.74,
+      "trend": "new"
+    }
+  ],
+  "regions": [
+    {
+      "id": "Awdal",
+      "label": "Awdal",
+      "total": 85437,
+      "reporting": true,
+      "districtsTotal": 4,
+      "districtsReporting": 4,
+      "results": {
+        "Waddani": {
+          "votes": 67335,
+          "percentage": 78.81
+        },
+        "Kulmiye": {
+          "votes": 17891,
+          "percentage": 20.94
+        },
+        "UCID": {
+          "votes": 211,
+          "percentage": 0.25
+        }
+      },
+      "leading": {
+        "party": "Waddani",
+        "candidate": "Abdirahman Mohamed Abdullahi",
+        "votes": 67335,
+        "percentage": 78.81,
+        "marginPct": 57.87
+      }
+    },
+    {
+      "id": "Maroodijeex",
+      "label": "Maroodi Jeex",
+      "total": 310021,
+      "reporting": true,
+      "districtsTotal": 4,
+      "districtsReporting": 4,
+      "results": {
+        "Kulmiye": {
+          "votes": 155802,
+          "percentage": 50.26
+        },
+        "Waddani": {
+          "votes": 150575,
+          "percentage": 48.57
+        },
+        "UCID": {
+          "votes": 3644,
+          "percentage": 1.18
+        }
+      },
+      "leading": {
+        "party": "Kulmiye",
+        "candidate": "Muse Bihi Abdi",
+        "votes": 155802,
+        "percentage": 50.26,
+        "marginPct": 1.69
+      }
+    },
+    {
+      "id": "Sahil",
+      "label": "Saaxil",
+      "total": 43090,
+      "reporting": true,
+      "districtsTotal": 2,
+      "districtsReporting": 2,
+      "results": {
+        "Kulmiye": {
+          "votes": 23724,
+          "percentage": 55.06
+        },
+        "Waddani": {
+          "votes": 19213,
+          "percentage": 44.59
+        },
+        "UCID": {
+          "votes": 153,
+          "percentage": 0.36
+        }
+      },
+      "leading": {
+        "party": "Kulmiye",
+        "candidate": "Muse Bihi Abdi",
+        "votes": 23724,
+        "percentage": 55.06,
+        "marginPct": 10.47
+      }
+    },
+    {
+      "id": "Sanaag",
+      "label": "Sanaag",
+      "total": 50820,
+      "reporting": true,
+      "districtsTotal": 5,
+      "districtsReporting": 3,
+      "results": {
+        "Waddani": {
+          "votes": 45372,
+          "percentage": 89.28
+        },
+        "Kulmiye": {
+          "votes": 5314,
+          "percentage": 10.46
+        },
+        "UCID": {
+          "votes": 134,
+          "percentage": 0.26
+        }
+      },
+      "leading": {
+        "party": "Waddani",
+        "candidate": "Abdirahman Mohamed Abdullahi",
+        "votes": 45372,
+        "percentage": 89.28,
+        "marginPct": 78.82
+      }
+    },
+    {
+      "id": "Sool",
+      "label": "Sool",
+      "total": 17524,
+      "reporting": true,
+      "districtsTotal": 4,
+      "districtsReporting": 2,
+      "results": {
+        "Waddani": {
+          "votes": 14572,
+          "percentage": 83.15
+        },
+        "Kulmiye": {
+          "votes": 2854,
+          "percentage": 16.29
+        },
+        "UCID": {
+          "votes": 98,
+          "percentage": 0.56
+        }
+      },
+      "leading": {
+        "party": "Waddani",
+        "candidate": "Abdirahman Mohamed Abdullahi",
+        "votes": 14572,
+        "percentage": 83.15,
+        "marginPct": 66.87
+      }
+    },
+    {
+      "id": "Togdheer",
+      "label": "Togdheer",
+      "total": 131234,
+      "reporting": true,
+      "districtsTotal": 3,
+      "districtsReporting": 3,
+      "results": {
+        "Waddani": {
+          "votes": 110841,
+          "percentage": 84.46
+        },
+        "Kulmiye": {
+          "votes": 19934,
+          "percentage": 15.19
+        },
+        "UCID": {
+          "votes": 459,
+          "percentage": 0.35
+        }
+      },
+      "leading": {
+        "party": "Waddani",
+        "candidate": "Abdirahman Mohamed Abdullahi",
+        "votes": 110841,
+        "percentage": 84.46,
+        "marginPct": 69.27
+      }
+    }
+  ],
+  "districts": [
+    {
+      "id": "Borama",
+      "region": "Awdal",
+      "total": 58080,
+      "reporting": true,
+      "available": true,
+      "results": {
+        "Waddani": {
+          "votes": 44771,
+          "percentage": 77.09
+        },
+        "Kulmiye": {
+          "votes": 13154,
+          "percentage": 22.65
+        },
+        "UCID": {
+          "votes": 155,
+          "percentage": 0.27
+        }
+      }
+    },
+    {
+      "id": "Zeila",
+      "region": "Awdal",
+      "total": 7742,
+      "reporting": true,
+      "available": true,
+      "results": {
+        "Waddani": {
+          "votes": 5281,
+          "percentage": 68.21
+        },
+        "Kulmiye": {
+          "votes": 2446,
+          "percentage": 31.59
+        },
+        "UCID": {
+          "votes": 15,
+          "percentage": 0.19
+        }
+      }
+    },
+    {
+      "id": "Lughaya",
+      "region": "Awdal",
+      "total": 6582,
+      "reporting": true,
+      "available": true,
+      "results": {
+        "Waddani": {
+          "votes": 5360,
+          "percentage": 81.43
+        },
+        "Kulmiye": {
+          "votes": 1206,
+          "percentage": 18.32
+        },
+        "UCID": {
+          "votes": 16,
+          "percentage": 0.24
+        }
+      }
+    },
+    {
+      "id": "Baki",
+      "region": "Awdal",
+      "total": 13033,
+      "reporting": true,
+      "available": true,
+      "results": {
+        "Waddani": {
+          "votes": 11923,
+          "percentage": 91.48
+        },
+        "Kulmiye": {
+          "votes": 1085,
+          "percentage": 8.33
+        },
+        "UCID": {
+          "votes": 25,
+          "percentage": 0.19
+        }
+      }
+    },
+    {
+      "id": "Hargeisa",
+      "region": "Maroodijeex",
+      "total": 236613,
+      "reporting": true,
+      "available": true,
+      "results": {
+        "Waddani": {
+          "votes": 130111,
+          "percentage": 54.99
+        },
+        "Kulmiye": {
+          "votes": 103412,
+          "percentage": 43.71
+        },
+        "UCID": {
+          "votes": 3090,
+          "percentage": 1.31
+        }
+      }
+    },
+    {
+      "id": "Gabiley",
+      "region": "Maroodijeex",
+      "total": 53896,
+      "reporting": true,
+      "available": true,
+      "results": {
+        "Kulmiye": {
+          "votes": 46103,
+          "percentage": 85.54
+        },
+        "Waddani": {
+          "votes": 7559,
+          "percentage": 14.03
+        },
+        "UCID": {
+          "votes": 234,
+          "percentage": 0.43
+        }
+      }
+    },
+    {
+      "id": "Baligubadle",
+      "region": "Maroodijeex",
+      "total": 10095,
+      "reporting": true,
+      "available": true,
+      "results": {
+        "Kulmiye": {
+          "votes": 5308,
+          "percentage": 52.58
+        },
+        "Waddani": {
+          "votes": 4727,
+          "percentage": 46.83
+        },
+        "UCID": {
+          "votes": 60,
+          "percentage": 0.59
+        }
+      }
+    },
+    {
+      "id": "Salahlay",
+      "region": "Maroodijeex",
+      "total": 9417,
+      "reporting": true,
+      "available": true,
+      "results": {
+        "Waddani": {
+          "votes": 8178,
+          "percentage": 86.84
+        },
+        "Kulmiye": {
+          "votes": 979,
+          "percentage": 10.4
+        },
+        "UCID": {
+          "votes": 260,
+          "percentage": 2.76
+        }
+      }
+    },
+    {
+      "id": "Berbera",
+      "region": "Sahil",
+      "total": 31663,
+      "reporting": true,
+      "available": true,
+      "results": {
+        "Kulmiye": {
+          "votes": 18143,
+          "percentage": 57.3
+        },
+        "Waddani": {
+          "votes": 13390,
+          "percentage": 42.29
+        },
+        "UCID": {
+          "votes": 130,
+          "percentage": 0.41
+        }
+      }
+    },
+    {
+      "id": "Sheikh",
+      "region": "Sahil",
+      "total": 11427,
+      "reporting": true,
+      "available": true,
+      "results": {
+        "Waddani": {
+          "votes": 5823,
+          "percentage": 50.96
+        },
+        "Kulmiye": {
+          "votes": 5581,
+          "percentage": 48.84
+        },
+        "UCID": {
+          "votes": 23,
+          "percentage": 0.2
+        }
+      }
+    },
+    {
+      "id": "Erigavo",
+      "region": "Sanaag",
+      "total": 30805,
+      "reporting": true,
+      "available": true,
+      "results": {
+        "Waddani": {
+          "votes": 28538,
+          "percentage": 92.64
+        },
+        "Kulmiye": {
+          "votes": 2181,
+          "percentage": 7.08
+        },
+        "UCID": {
+          "votes": 86,
+          "percentage": 0.28
+        }
+      }
+    },
+    {
+      "id": "El Afweyn",
+      "region": "Sanaag",
+      "total": 12662,
+      "reporting": true,
+      "available": true,
+      "results": {
+        "Waddani": {
+          "votes": 11314,
+          "percentage": 89.35
+        },
+        "Kulmiye": {
+          "votes": 1315,
+          "percentage": 10.39
+        },
+        "UCID": {
+          "votes": 33,
+          "percentage": 0.26
+        }
+      }
+    },
+    {
+      "id": "Garadag",
+      "region": "Sanaag",
+      "total": 7353,
+      "reporting": true,
+      "available": true,
+      "results": {
+        "Waddani": {
+          "votes": 5520,
+          "percentage": 75.07
+        },
+        "Kulmiye": {
+          "votes": 1818,
+          "percentage": 24.72
+        },
+        "UCID": {
+          "votes": 15,
+          "percentage": 0.2
+        }
+      }
+    },
+    {
+      "id": "Badhan",
+      "region": "Sanaag",
+      "total": 0,
+      "reporting": false,
+      "available": true,
+      "results": {
+        "Waddani": {
+          "votes": 0,
+          "percentage": 0
+        },
+        "Kulmiye": {
+          "votes": 0,
+          "percentage": 0
+        },
+        "UCID": {
+          "votes": 0,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "id": "Dhahar",
+      "region": "Sanaag",
+      "total": 0,
+      "reporting": false,
+      "available": true,
+      "results": {
+        "Waddani": {
+          "votes": 0,
+          "percentage": 0
+        },
+        "Kulmiye": {
+          "votes": 0,
+          "percentage": 0
+        },
+        "UCID": {
+          "votes": 0,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "id": "Las Anod",
+      "region": "Sool",
+      "total": 0,
+      "reporting": false,
+      "available": true,
+      "results": {
+        "Waddani": {
+          "votes": 0,
+          "percentage": 0
+        },
+        "Kulmiye": {
+          "votes": 0,
+          "percentage": 0
+        },
+        "UCID": {
+          "votes": 0,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "id": "Aynabo",
+      "region": "Sool",
+      "total": 16057,
+      "reporting": true,
+      "available": true,
+      "results": {
+        "Waddani": {
+          "votes": 13136,
+          "percentage": 81.81
+        },
+        "Kulmiye": {
+          "votes": 2823,
+          "percentage": 17.58
+        },
+        "UCID": {
+          "votes": 98,
+          "percentage": 0.61
+        }
+      }
+    },
+    {
+      "id": "Hudun",
+      "region": "Sool",
+      "total": 1467,
+      "reporting": true,
+      "available": true,
+      "results": {
+        "Waddani": {
+          "votes": 1436,
+          "percentage": 97.89
+        },
+        "Kulmiye": {
+          "votes": 31,
+          "percentage": 2.11
+        },
+        "UCID": {
+          "votes": 0,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "id": "Taleh",
+      "region": "Sool",
+      "total": 0,
+      "reporting": false,
+      "available": true,
+      "results": {
+        "Waddani": {
+          "votes": 0,
+          "percentage": 0
+        },
+        "Kulmiye": {
+          "votes": 0,
+          "percentage": 0
+        },
+        "UCID": {
+          "votes": 0,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "id": "Burao",
+      "region": "Togdheer",
+      "total": 99554,
+      "reporting": true,
+      "available": true,
+      "results": {
+        "Waddani": {
+          "votes": 80513,
+          "percentage": 80.87
+        },
+        "Kulmiye": {
+          "votes": 18642,
+          "percentage": 18.73
+        },
+        "UCID": {
+          "votes": 399,
+          "percentage": 0.4
+        }
+      }
+    },
+    {
+      "id": "Odweyne",
+      "region": "Togdheer",
+      "total": 27742,
+      "reporting": true,
+      "available": true,
+      "results": {
+        "Waddani": {
+          "votes": 26918,
+          "percentage": 97.03
+        },
+        "Kulmiye": {
+          "votes": 782,
+          "percentage": 2.82
+        },
+        "UCID": {
+          "votes": 42,
+          "percentage": 0.15
+        }
+      }
+    },
+    {
+      "id": "Buhoodle",
+      "region": "Togdheer",
+      "total": 3938,
+      "reporting": true,
+      "available": true,
+      "results": {
+        "Waddani": {
+          "votes": 3410,
+          "percentage": 86.59
+        },
+        "Kulmiye": {
+          "votes": 510,
+          "percentage": 12.95
+        },
+        "UCID": {
+          "votes": 18,
+          "percentage": 0.46
+        }
+      }
+    }
+  ],
+  "sources": {
+    "slnec": {
+      "state": "skipped",
+      "error": "seed build — not fetched",
+      "ms": 0,
+      "documents": 0
+    },
+    "wikipedia": {
+      "state": "ok",
+      "problems": [],
+      "ms": 4,
+      "fetchedAt": "2026-12-03T01:24:15.658Z",
+      "revision": null,
+      "parsedVia": null,
+      "documents": 0
+    }
+  },
+  "comparison": null,
+  "notes": [
+    "seed snapshot"
+  ],
+  "history": [
+    {
+      "at": "2026-12-03T01:24:15.658Z",
+      "syncStatus": "live_wikipedia",
+      "counted": 638126
+    }
+  ]
+}
