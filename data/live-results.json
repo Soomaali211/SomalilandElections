@@ -7,19 +7,41 @@
     "type": "Madaxweyne",
     "date": "2024-11-13"
   },
-  "lastUpdated": "2026-12-03T01:24:15.658Z",
-  "syncStatus": "cached_fallback",
+  "lastUpdated": "2026-12-04T10:50:21.284Z",
+  "syncStatus": "live_slnec",
   "sourceAttribution": {
     "primary": {
-      "kind": "wikipedia",
-      "url": "https://en.wikipedia.org/wiki/2024_Somaliland_presidential_election"
+      "kind": "slnec",
+      "url": "https://www.slnec.net/election-results"
     },
     "urls": [
+      "https://www.slnec.net/election-results",
       "https://en.wikipedia.org/wiki/2024_Somaliland_presidential_election"
     ],
-    "documents": [],
-    "verification": "unverified",
-    "note": "Seed snapshot from Wikipedia table (2024 Presidential) — replaced on first successful sync"
+    "documents": [
+      {
+        "label": "Presidential Election Results 2024 Download Document",
+        "url": "https://cdn.prod.website-files.com/66b09749e166275ae23e499c/6808cc6090a27ab2e54a93e3_Tirada%20Codadka%20Doorashada%20Madaxtooyadda%20ee%2013%20Nov%202024.pdf"
+      },
+      {
+        "label": "Political Parties Elections Results 2024 Download Document",
+        "url": "https://cdn.prod.website-files.com/66b09749e166275ae23e499c/6808cc8b3eb6704bbd09ea21_Tirada%20Codadka%20Doorashada%20Xisbiyada%20iyo%20Ururada%20Siyaasada%20ee%2013%20Nov%202024.pdf"
+      },
+      {
+        "label": "The 2024 Presidential and Political Organizations Election Results by Polling Station Download Document",
+        "url": "https://drive.google.com/uc?export=download&id=1gFF4-BYcsuSbEDXsqp2sRPCnXpu56Ogt"
+      },
+      {
+        "label": "Local Council Election Results 2021 Download Document",
+        "url": "https://cdn.prod.website-files.com/66b09749e166275ae23e499c/66dd219f6fc2046c11a4a30c_NATIIJADA%20GOLAHA%20DEEGAAN%20DOORASHADA%202021.pdf"
+      },
+      {
+        "label": "Parliamentary Election Results 2021 Download Document",
+        "url": "https://cdn.prod.website-files.com/66b09749e166275ae23e499c/66dd219f30ed9bceae010fa0_NATIIJADA%20GOLAHA%20WAKIILADA%20DOORASHADA%202021-2.pdf"
+      }
+    ],
+    "verification": "cross_checked",
+    "note": "Source: Somaliland National Electoral Commission"
   },
   "nationalSummary": {
     "totalVotesCounted": 638126,
@@ -702,26 +724,35 @@
   ],
   "sources": {
     "slnec": {
-      "state": "skipped",
-      "error": "seed build — not fetched",
-      "ms": 0,
-      "documents": 0
+      "state": "ok",
+      "problems": [],
+      "ms": 596,
+      "fetchedAt": "2026-12-04T10:50:21.073Z",
+      "revision": null,
+      "parsedVia": "inline-chart",
+      "documents": 5
     },
     "wikipedia": {
       "state": "ok",
       "problems": [],
-      "ms": 4,
-      "fetchedAt": "2026-12-03T01:24:15.658Z",
-      "revision": null,
+      "ms": 211,
+      "fetchedAt": "2026-12-04T10:50:21.283Z",
+      "revision": 1388256427,
       "parsedVia": null,
       "documents": 0
     }
   },
-  "comparison": null,
-  "notes": [
-    "seed snapshot"
-  ],
+  "comparison": {
+    "agree": true,
+    "diffs": []
+  },
+  "notes": [],
   "history": [
+    {
+      "at": "2026-12-04T10:50:21.284Z",
+      "syncStatus": "live_slnec",
+      "counted": 638126
+    },
     {
       "at": "2026-12-03T01:24:15.658Z",
       "syncStatus": "live_wikipedia",
