@@ -49,7 +49,8 @@
     ],
     "license": "CC BY 4.0",
     "url": "https://opensomaliland.org/dataset/somaliland-district-boundaries",
-    "status": "source verified; GeoJSON not yet vendored into repository"
+    "status": "source verified; GeoJSON not yet vendored into repository",
+    "knownLimitation": "The three districts without published polygons have their territory included within neighbouring published polygons in the six-region dataset; this is not independent 22-district boundary coverage."
   },
   "intendedCoverage": {
     "exactPublishedDistricts": 19,
@@ -68,7 +69,8 @@
     "Do not invent coordinates or claim 90 percent accuracy without independent validation.",
     "Keep source polygons and estimated polygons distinguishable in metadata and styling.",
     "Do not replace the existing 22-district SVG map or election dashboard.",
-    "The 22 SVG paths are not georeferenced merely because all labels exist; retain as local SVG geometry until independently registered."
+    "The 22 SVG paths are not georeferenced merely because all labels exist; retain as local SVG geometry until independently registered.",
+    "Do not use point-in-polygon results from the 19-feature layer as verified district attribution inside the unseparated territories of Salahlay, Garadag, or Dhahar."
   ],
   "svgReference": {
     "file": "data/districts-2024-wikimedia.svg",
