@@ -1,0 +1,253 @@
+{
+  "type": "FeatureCollection",
+  "name": "Somaliland_missing_districts_provisional",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "metadata": {
+    "purpose": "Provisional georeferenced draft for the three districts missing from the supplied KML / 2022 published boundary layer.",
+    "input_kml": "somaliland .kml",
+    "input_kml_sha256": "75e43c623ff9dd6ab2ea92a1f9a7f1a68f766a644859c64134253f0c939018a5",
+    "input_kml_placemarks": 18,
+    "target_districts": [
+      "Salahlay",
+      "Garadag",
+      "Dhahar"
+    ],
+    "user_confirmed_regions": {
+      "Salahlay": "Maroodi Jeex",
+      "Garadag": "Sanaag",
+      "Dhahar": "Sanaag"
+    },
+    "georeferencing": "Approximate manual graticule-based transform from the Ministry map screenshot; not a fitted control-point transform.",
+    "accuracy_target": 0.9,
+    "accuracy_verified": false,
+    "status": "PROVISIONAL - NOT VALIDATED",
+    "required_qa": [
+      "obtain original-resolution map raster",
+      "digitize all boundary vertices",
+      "fit/check distributed control points",
+      "compare with authoritative local boundary evidence",
+      "check gaps/overlaps against adjacent district polygons",
+      "independent field or authoritative validation"
+    ],
+    "source_attribution": "Ministry of National Planning and Development, Republic of Somaliland, National Development Plan II 2017–2021, map of Somaliland; map cites Law No. 23/2002."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "district": "Salahlay",
+        "region": "Maroodi Jeex",
+        "boundary_status": "estimated_provisional",
+        "source_method": "manual visual digitization from Ministry of Planning district map; approximate graticule transform",
+        "source_map": "Republic of Somaliland, National Development Plan II (2017–2021), map of Somaliland, Ministry of National Planning and Development",
+        "source_map_reference": "Law No. 23/2002 (as printed on map)",
+        "coordinate_reference_system": "EPSG:4326",
+        "confidence_target": 0.9,
+        "confidence_verified": false,
+        "review_required": true,
+        "not_for_legal_survey_or_high_precision_area_calculation": true,
+        "notes": "Draft geometry only. Boundary vertices require detailed digitization against the original-resolution map and independent validation."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              43.172775,
+              9.510549
+            ],
+            [
+              43.287958,
+              9.647679
+            ],
+            [
+              43.486911,
+              9.700422
+            ],
+            [
+              43.675393,
+              9.637131
+            ],
+            [
+              43.780105,
+              9.447257
+            ],
+            [
+              43.748691,
+              9.21519
+            ],
+            [
+              43.623037,
+              9.035865
+            ],
+            [
+              43.445026,
+              8.877637
+            ],
+            [
+              43.256545,
+              8.909283
+            ],
+            [
+              43.141361,
+              9.078059
+            ],
+            [
+              43.099476,
+              9.278481
+            ],
+            [
+              43.172775,
+              9.510549
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "district": "Garadag",
+        "region": "Sanaag",
+        "boundary_status": "estimated_provisional",
+        "source_method": "manual visual digitization from Ministry of Planning district map; approximate graticule transform",
+        "source_map": "Republic of Somaliland, National Development Plan II (2017–2021), map of Somaliland, Ministry of National Planning and Development",
+        "source_map_reference": "Law No. 23/2002 (as printed on map)",
+        "coordinate_reference_system": "EPSG:4326",
+        "confidence_target": 0.9,
+        "confidence_verified": false,
+        "review_required": true,
+        "not_for_legal_survey_or_high_precision_area_calculation": true,
+        "notes": "Draft geometry only. Boundary vertices require detailed digitization against the original-resolution map and independent validation."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              45.277487,
+              9.732068
+            ],
+            [
+              45.403141,
+              9.900844
+            ],
+            [
+              45.612565,
+              9.974684
+            ],
+            [
+              45.842932,
+              9.890295
+            ],
+            [
+              46,
+              9.689873
+            ],
+            [
+              45.968586,
+              9.468354
+            ],
+            [
+              45.82199,
+              9.28903
+            ],
+            [
+              45.612565,
+              9.172996
+            ],
+            [
+              45.403141,
+              9.225738
+            ],
+            [
+              45.256545,
+              9.383966
+            ],
+            [
+              45.193717,
+              9.57384
+            ],
+            [
+              45.277487,
+              9.732068
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "district": "Dhahar",
+        "region": "Sanaag",
+        "boundary_status": "estimated_provisional",
+        "source_method": "manual visual digitization from Ministry of Planning district map; approximate graticule transform",
+        "source_map": "Republic of Somaliland, National Development Plan II (2017–2021), map of Somaliland, Ministry of National Planning and Development",
+        "source_map_reference": "Law No. 23/2002 (as printed on map)",
+        "coordinate_reference_system": "EPSG:4326",
+        "confidence_target": 0.9,
+        "confidence_verified": false,
+        "review_required": true,
+        "not_for_legal_survey_or_high_precision_area_calculation": true,
+        "notes": "Draft geometry only. Boundary vertices require detailed digitization against the original-resolution map and independent validation."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              47.329843,
+              10.016878
+            ],
+            [
+              47.507853,
+              10.175105
+            ],
+            [
+              47.73822,
+              10.206751
+            ],
+            [
+              47.926702,
+              10.080169
+            ],
+            [
+              48,
+              9.890295
+            ],
+            [
+              47.968586,
+              9.658228
+            ],
+            [
+              47.801047,
+              9.5
+            ],
+            [
+              47.581152,
+              9.510549
+            ],
+            [
+              47.403141,
+              9.658228
+            ],
+            [
+              47.308901,
+              9.848101
+            ],
+            [
+              47.329843,
+              10.016878
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "targetDistrictCount": 22,
+  "suppliedKml": {
+    "file": "somaliland .kml",
+    "placemarkCount": 18,
+    "officialDistrictMatches": 17,
+    "extraFeatures": [
+      "Laasqoray"
+    ],
+    "officialDistrictsMissing": [
+      "Badhan",
+      "Baligubadle",
+      "Salahlay",
+      "Garadag",
+      "Dhahar"
+    ],
+    "featureNames": [
+      "Zeylac",
+      "Laasqoray",
+      "Ceerigaabo",
+      "Lughaye",
+      "Ceel Afweyn",
+      "Baki",
+      "Borama",
+      "Hargeysa",
+      "Gebiley",
+      "Sheikh",
+      "Burco",
+      "Caynabo",
+      "Owdweyne",
+      "Taleex",
+      "Xudun",
+      "Laas Caanood",
+      "Buuhoodle",
+      "Berbera"
+    ],
+    "coordinateFormat": "KML WGS84 longitude,latitude[,altitude]",
+    "status": "source geometry inspected; not yet imported into app"
+  },
+  "supplementarySource": {
+    "name": "OpenSomaliland / geoBoundaries Somaliland District Boundaries",
+    "sourceYear": 2022,
+    "publishedFeatureCount": 19,
+    "officialDistrictsWithoutPublishedPolygon": [
+      "Salahlay",
+      "Garadag",
+      "Dhahar"
+    ],
+    "license": "CC BY 4.0",
+    "url": "https://opensomaliland.org/dataset/somaliland-district-boundaries",
+    "status": "source verified; GeoJSON not yet vendored into repository",
+    "knownLimitation": "The three districts without published polygons have their territory included within neighbouring published polygons in the six-region dataset; this is not independent 22-district boundary coverage."
+  },
+  "intendedCoverage": {
+    "exactPublishedDistricts": 19,
+    "svgLabelCoverage": 22,
+    "estimatedDistricts": [
+      "Salahlay",
+      "Garadag",
+      "Dhahar"
+    ],
+    "estimatedAccuracyTarget": 0.9,
+    "accuracyVerified": false,
+    "georeferencedWgs84Coverage": 0,
+    "provisionalEstimatedDistricts": [
+      "Salahlay",
+      "Garadag",
+      "Dhahar"
+    ],
+    "provisionalWgs84DraftCount": 3
+  },
+  "safety": [
+    "Do not treat Laasqoray as one of the 22 districts in the current app registry.",
+    "Do not invent coordinates or claim 90 percent accuracy without independent validation.",
+    "Keep source polygons and estimated polygons distinguishable in metadata and styling.",
+    "Do not replace the existing 22-district SVG map or election dashboard.",
+    "The 22 SVG paths are not georeferenced merely because all labels exist; retain as local SVG geometry until independently registered.",
+    "Do not use point-in-polygon results from the 19-feature layer as verified district attribution inside the unseparated territories of Salahlay, Garadag, or Dhahar."
+  ],
+  "svgReference": {
+    "file": "data/districts-2024-wikimedia.svg",
+    "districtPathLabels": 22,
+    "districtLabels": [
+      "Dhahar",
+      "Garadag",
+      "Salahlay",
+      "Badhan",
+      "Erigavo",
+      "El Afweyn",
+      "Boroma",
+      "Baki",
+      "Lughaya",
+      "Sheikh",
+      "Berbera",
+      "Zeila",
+      "Hargeisa",
+      "Gabiley",
+      "Buhoodle",
+      "Burao",
+      "Odweyne",
+      "Taleh",
+      "Hudun",
+      "Las Anod",
+      "Aynabo",
+      "Baligubadle"
+    ],
+    "coordinateSystem": "local SVG viewBox coordinates",
+    "georeferenced": false,
+    "intendedUse": "visual reference and district-name/path extraction only; not valid WGS84 geometry",
+    "note": "The SVG includes all 22 district-labelled paths, but its coordinates are drawing coordinates. Do not apply a single affine transform or label as EPSG:4326 without control-point residual validation."
+  },
+  "regionAssignments": {
+    "Awdal": [
+      "Baki",
+      "Borama",
+      "Lughaya",
+      "Zeila"
+    ],
+    "Maroodi Jeex": [
+      "Baligubadle",
+      "Gabiley",
+      "Hargeisa",
+      "Salahlay"
+    ],
+    "Sahil": [
+      "Berbera",
+      "Sheikh"
+    ],
+    "Sanaag": [
+      "Badhan",
+      "Dhahar",
+      "El Afweyn",
+      "Erigavo",
+      "Garadag"
+    ],
+    "Sool": [
+      "Aynabo",
+      "Hudun",
+      "Las Anod",
+      "Taleh"
+    ],
+    "Togdheer": [
+      "Buhoodle",
+      "Burao",
+      "Odweyne"
+    ]
+  },
+  "georeferencingStatus": {
+    "availableInputs": [
+      "data/districts-22.json local SVG-style district paths and centers",
+      "data/districts-2024-wikimedia.svg 22 labelled district paths",
+      "previously inspected user KML coverage summary"
+    ],
+    "safeUseNow": "visual district reference and region/district registry checks",
+    "wgs84GeometryCreated": true,
+    "reason": "A separate provisional three-feature WGS84 draft was digitized approximately from the graticule on the Ministry of Planning NDP II map. It is not a fitted control-point solution and has not passed independent accuracy or topology validation.",
+    "nextRequired": "Obtain the original-resolution map raster and the published 19-feature GeoJSON; redigitize boundary vertices, fit distributed control points, validate residuals, and check adjacency/gaps/overlaps before production use.",
+    "verifiedWgs84GeometryCreated": false,
+    "provisionalGeometryFile": "data/gis/estimated-missing-districts.provisional.geojson"
+  }
+}
