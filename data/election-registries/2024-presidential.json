@@ -1,0 +1,43 @@
+{
+  "registryVersion": 1,
+  "electionId": "somaliland-presidential-2024",
+  "electionType": "presidential",
+  "electionDate": "2024-11-13",
+  "sourceDocument": "Tirada Codadka Doorashada Madaxtooyadda ee 13 Nov 2024.pdf",
+  "parties": [
+    {
+      "id": "waddani",
+      "name": "Waddani",
+      "aliases": [
+        "Wadani",
+        "Xisbiga Waddani"
+      ]
+    },
+    {
+      "id": "kulmiye",
+      "name": "Kulmiye",
+      "aliases": [
+        "Xisbiga Kulmiye"
+      ]
+    },
+    {
+      "id": "ucid",
+      "name": "UCID",
+      "aliases": [
+        "Ucid",
+        "Xisbiga UCID"
+      ]
+    }
+  ],
+  "voteColumns": [
+    "totalCast",
+    "invalid",
+    "disputed",
+    "valid"
+  ],
+  "partyVoteIds": [
+    "waddani",
+    "kulmiye",
+    "ucid"
+  ]
+}

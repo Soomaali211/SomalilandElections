@@ -1,0 +1,117 @@
+{
+  "registryVersion": 1,
+  "electionId": "somaliland-political-parties-2024",
+  "electionType": "political-parties",
+  "electionDate": "2024-11-13",
+  "sourceDocument": "Tirada Codadka Doorashada Xisbiyada iyo Ururada Siyaasada ee 13 Nov 2024.pdf",
+  "parties": [
+    {
+      "id": "barwaaqo",
+      "name": "Barwaaqo",
+      "category": "organization",
+      "aliases": [
+        "Ururka Barwaaqo",
+        "Barwaaqo"
+      ]
+    },
+    {
+      "id": "rajo",
+      "name": "Rajo",
+      "category": "organization",
+      "aliases": [
+        "Ururka Rajo",
+        "Rajo"
+      ]
+    },
+    {
+      "id": "horseed",
+      "name": "Horseed",
+      "category": "organization",
+      "aliases": [
+        "Ururka Horseed",
+        "Horseed"
+      ]
+    },
+    {
+      "id": "talo-wadaag",
+      "name": "Talo-wadaag",
+      "category": "organization",
+      "aliases": [
+        "Ururka Talo-wadaag",
+        "Talo-wadaag"
+      ]
+    },
+    {
+      "id": "ucid",
+      "name": "UCID",
+      "category": "party",
+      "aliases": [
+        "Xisbiga UCID",
+        "UCID"
+      ]
+    },
+    {
+      "id": "kaah",
+      "name": "Kaah",
+      "category": "organization",
+      "aliases": [
+        "Ururka Kaah",
+        "Kaah"
+      ]
+    },
+    {
+      "id": "hilaac",
+      "name": "Hilaac",
+      "category": "organization",
+      "aliases": [
+        "Ururka Hilaac",
+        "Hilaac"
+      ]
+    },
+    {
+      "id": "shacabka",
+      "name": "Shacabka",
+      "category": "organization",
+      "aliases": [
+        "Ururka Shacabka",
+        "Shacabka"
+      ]
+    },
+    {
+      "id": "kulmiye",
+      "name": "Kulmiye",
+      "category": "party",
+      "aliases": [
+        "Xisbiga Kulmiye",
+        "Kulmiye"
+      ]
+    },
+    {
+      "id": "waddani",
+      "name": "Waddani",
+      "category": "party",
+      "aliases": [
+        "Xisbiga Waddani",
+        "Wadani"
+      ]
+    }
+  ],
+  "voteColumns": [
+    "totalCast",
+    "invalid",
+    "disputed",
+    "valid"
+  ],
+  "partyVoteIds": [
+    "barwaaqo",
+    "rajo",
+    "horseed",
+    "talo-wadaag",
+    "ucid",
+    "kaah",
+    "hilaac",
+    "shacabka",
+    "kulmiye",
+    "waddani"
+  ]
+}
