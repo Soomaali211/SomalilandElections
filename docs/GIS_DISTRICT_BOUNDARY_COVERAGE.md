@@ -85,3 +85,15 @@ Consequences for this application:
 - Any future three estimated polygons must be carved or reconstructed only from traceable references, checked for gaps/overlaps, and clearly labelled as estimated; do not simply duplicate or clip neighbouring polygons without evidence.
 
 Reference: https://opensomaliland.org/dataset/somaliland-admin-regions-6
+
+## Public metadata API route for the source file
+
+OpenSomaliland documents a public read-only Data API. The dataset metadata can be requested directly here:
+
+https://opensomaliland.org/api/action/package_show?id=somaliland-district-boundaries
+
+That response contains the resource metadata and download URLs for the GeoJSON and 22-district CSV. The API guide documents `package_show` as the metadata lookup action and states that public read access requires no API key:
+
+https://opensomaliland.org/api-guide
+
+The metadata endpoint was identified, but its JSON response and the underlying GeoJSON bytes were not readable through the current execution tools. This records a reproducible source route without claiming that the geometry has been downloaded.
