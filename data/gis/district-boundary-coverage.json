@@ -53,18 +53,53 @@
   },
   "intendedCoverage": {
     "exactPublishedDistricts": 19,
+    "svgLabelCoverage": 22,
     "estimatedDistricts": [
       "Salahlay",
       "Garadag",
       "Dhahar"
     ],
     "estimatedAccuracyTarget": 0.9,
-    "accuracyVerified": false
+    "accuracyVerified": false,
+    "georeferencedWgs84Coverage": 0
   },
   "safety": [
     "Do not treat Laasqoray as one of the 22 districts in the current app registry.",
     "Do not invent coordinates or claim 90 percent accuracy without independent validation.",
     "Keep source polygons and estimated polygons distinguishable in metadata and styling.",
-    "Do not replace the existing 22-district SVG map or election dashboard."
-  ]
+    "Do not replace the existing 22-district SVG map or election dashboard.",
+    "The 22 SVG paths are not georeferenced merely because all labels exist; retain as local SVG geometry until independently registered."
+  ],
+  "svgReference": {
+    "file": "data/districts-2024-wikimedia.svg",
+    "districtPathLabels": 22,
+    "districtLabels": [
+      "Dhahar",
+      "Garadag",
+      "Salahlay",
+      "Badhan",
+      "Erigavo",
+      "El Afweyn",
+      "Boroma",
+      "Baki",
+      "Lughaya",
+      "Sheikh",
+      "Berbera",
+      "Zeila",
+      "Hargeisa",
+      "Gabiley",
+      "Buhoodle",
+      "Burao",
+      "Odweyne",
+      "Taleh",
+      "Hudun",
+      "Las Anod",
+      "Aynabo",
+      "Baligubadle"
+    ],
+    "coordinateSystem": "local SVG viewBox coordinates",
+    "georeferenced": false,
+    "intendedUse": "visual reference and district-name/path extraction only; not valid WGS84 geometry",
+    "note": "The SVG includes all 22 district-labelled paths, but its coordinates are drawing coordinates. Do not apply a single affine transform or label as EPSG:4326 without control-point residual validation."
+  }
 }
