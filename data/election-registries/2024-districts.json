@@ -1,0 +1,226 @@
+{
+  "registryVersion": 1,
+  "regions": [
+    {
+      "id": "Awdal",
+      "aliases": [
+        "Awdal"
+      ]
+    },
+    {
+      "id": "Maroodijeex",
+      "aliases": [
+        "Maroodi-Jeex",
+        "Maroodi Jeex"
+      ]
+    },
+    {
+      "id": "Sahil",
+      "aliases": [
+        "Saaxil"
+      ]
+    },
+    {
+      "id": "Togdheer",
+      "aliases": [
+        "Togdheer"
+      ]
+    },
+    {
+      "id": "Sool",
+      "aliases": [
+        "Sool"
+      ]
+    },
+    {
+      "id": "Sanaag",
+      "aliases": [
+        "Sanaag",
+        "Sanag"
+      ]
+    }
+  ],
+  "districts": [
+    {
+      "id": "Zeila",
+      "region": "Awdal",
+      "aliases": [
+        "Zeila",
+        "Saylac",
+        "Zeylac",
+        "Zaylac"
+      ]
+    },
+    {
+      "id": "Lughaya",
+      "region": "Awdal",
+      "aliases": [
+        "Lughaya",
+        "Lughaye"
+      ]
+    },
+    {
+      "id": "Borama",
+      "region": "Awdal",
+      "aliases": [
+        "Borama",
+        "Boorame"
+      ]
+    },
+    {
+      "id": "Baki",
+      "region": "Awdal",
+      "aliases": [
+        "Baki"
+      ]
+    },
+    {
+      "id": "Gabiley",
+      "region": "Maroodijeex",
+      "aliases": [
+        "Gabiley",
+        "Gebiley"
+      ]
+    },
+    {
+      "id": "Hargeisa",
+      "region": "Maroodijeex",
+      "aliases": [
+        "Hargeisa",
+        "Hargeysa"
+      ]
+    },
+    {
+      "id": "Baligubadle",
+      "region": "Maroodijeex",
+      "aliases": [
+        "Baligubadle",
+        "Bali-gubedle"
+      ]
+    },
+    {
+      "id": "Salahlay",
+      "region": "Maroodijeex",
+      "aliases": [
+        "Salahlay",
+        "Salaxley"
+      ]
+    },
+    {
+      "id": "Berbera",
+      "region": "Sahil",
+      "aliases": [
+        "Berbera",
+        "Berbara"
+      ]
+    },
+    {
+      "id": "Sheikh",
+      "region": "Sahil",
+      "aliases": [
+        "Sheikh",
+        "Sheekh"
+      ]
+    },
+    {
+      "id": "Burao",
+      "region": "Togdheer",
+      "aliases": [
+        "Burao",
+        "Burco"
+      ]
+    },
+    {
+      "id": "Odweyne",
+      "region": "Togdheer",
+      "aliases": [
+        "Odweyne",
+        "Oodweyne"
+      ]
+    },
+    {
+      "id": "Buhoodle",
+      "region": "Togdheer",
+      "aliases": [
+        "Buhoodle",
+        "Buuhoodle",
+        "Buhodle"
+      ]
+    },
+    {
+      "id": "Aynabo",
+      "region": "Sool",
+      "aliases": [
+        "Aynabo",
+        "Caynabo"
+      ]
+    },
+    {
+      "id": "Las Anod",
+      "region": "Sool",
+      "aliases": [
+        "Las Anod",
+        "Laascaanood",
+        "Lasanod"
+      ]
+    },
+    {
+      "id": "Hudun",
+      "region": "Sool",
+      "aliases": [
+        "Hudun",
+        "Xudun"
+      ]
+    },
+    {
+      "id": "Taleh",
+      "region": "Sool",
+      "aliases": [
+        "Taleh",
+        "Taleex"
+      ]
+    },
+    {
+      "id": "Garadag",
+      "region": "Sanaag",
+      "aliases": [
+        "Garadag",
+        "Gar'adag",
+        "Garadaag"
+      ]
+    },
+    {
+      "id": "El Afweyn",
+      "region": "Sanaag",
+      "aliases": [
+        "El Afweyn",
+        "Ceel-afweyn",
+        "Ceel Afweyn"
+      ]
+    },
+    {
+      "id": "Erigavo",
+      "region": "Sanaag",
+      "aliases": [
+        "Erigavo",
+        "Ceerigaabo",
+        "Erigaabo"
+      ]
+    },
+    {
+      "id": "Badhan",
+      "region": "Sanaag",
+      "aliases": [
+        "Badhan"
+      ]
+    },
+    {
+      "id": "Dhahar",
+      "region": "Sanaag",
+      "aliases": [
+        "Dhahar",
+        "Dhaxaar"
+      ]
+    }
+  ]
+}
