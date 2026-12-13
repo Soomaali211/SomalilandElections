@@ -42,3 +42,15 @@ For any future estimated polygon, retain:
 - `review_required: true`
 
 Keep the dashboard, live-results pipeline, and existing 22-district SVG map unchanged. Do not silently absorb Laasqoray into another district.
+
+## Upstream geoBoundaries source endpoint
+
+The upstream geoBoundaries API record for Somalia ADM2 is:
+https://www.geoboundaries.org/api/current/gbOpen/SOM/ADM2/
+
+The API currently reports 118 Somalia ADM2 units, CC BY 4.0, source GPEI / Frank Salet, reference year 2022, with this full GeoJSON:
+https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SOM/ADM2/geoBoundaries-SOM-ADM2.geojson
+
+This is a country-wide Somalia layer, not the Somaliland-only 19-feature extract. It must not be imported wholesale as the app's Somaliland districts: filter by verified district identity and compare against the OpenSomaliland extract and user KML. The API metadata is evidence of source availability, not evidence that the 118-feature layer is equivalent to the Somaliland dataset.
+
+The download host was inaccessible from the execution environment during this pass, so no source geometry has been copied into the repository. This is why georeferencing and polygon generation remain pending rather than fabricated.
