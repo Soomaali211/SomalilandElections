@@ -101,5 +101,52 @@
     "georeferenced": false,
     "intendedUse": "visual reference and district-name/path extraction only; not valid WGS84 geometry",
     "note": "The SVG includes all 22 district-labelled paths, but its coordinates are drawing coordinates. Do not apply a single affine transform or label as EPSG:4326 without control-point residual validation."
+  },
+  "regionAssignments": {
+    "Awdal": [
+      "Baki",
+      "Borama",
+      "Lughaya",
+      "Zeila"
+    ],
+    "Maroodi Jeex": [
+      "Baligubadle",
+      "Gabiley",
+      "Hargeisa",
+      "Salahlay"
+    ],
+    "Sahil": [
+      "Berbera",
+      "Sheikh"
+    ],
+    "Sanaag": [
+      "Badhan",
+      "Dhahar",
+      "El Afweyn",
+      "Erigavo",
+      "Garadag"
+    ],
+    "Sool": [
+      "Aynabo",
+      "Hudun",
+      "Las Anod",
+      "Taleh"
+    ],
+    "Togdheer": [
+      "Buhoodle",
+      "Burao",
+      "Odweyne"
+    ]
+  },
+  "georeferencingStatus": {
+    "availableInputs": [
+      "data/districts-22.json local SVG-style district paths and centers",
+      "data/districts-2024-wikimedia.svg 22 labelled district paths",
+      "previously inspected user KML coverage summary"
+    ],
+    "safeUseNow": "visual district reference and region/district registry checks",
+    "wgs84GeometryCreated": false,
+    "reason": "The SVG paths and centers are local drawing coordinates; the 19-feature source GeoJSON and original KML coordinate file are not available as retrievable geometry in this execution. No control-point residual test can be run.",
+    "nextRequired": "Obtain the actual 19-feature GeoJSON or source KML geometry, then fit and independently validate georeferencing before creating estimated polygons."
   }
 }
