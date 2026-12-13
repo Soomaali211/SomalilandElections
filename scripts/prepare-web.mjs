@@ -9,6 +9,7 @@ const entries = [
   'config',
   'scripts/lib/html.mjs',
   'scripts/lib/regions.mjs',
+  'scripts/lib/normalize.mjs',
   'scripts/sources/wikipedia-parse.mjs'
 ];
 
