@@ -113,6 +113,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ github.event_name == 'workflow_dispatch' && format('v{0}', inputs.version) || github.ref_name }}
+          target_commitish: ${{ github.sha }}
           name: Somaliland Elections v${{ steps.version.outputs.name }}
           generate_release_notes: true
           files: |
