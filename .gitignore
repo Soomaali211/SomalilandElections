@@ -1,0 +1,24 @@
+# Dependencies and generated web bundle
+node_modules/
+www/
+
+# Capacitor / Android build output
+android/.gradle/
+android/.idea/
+android/build/
+android/app/build/
+android/captures/
+android/local.properties
+
+# Signing material must never be committed
+*.jks
+*.keystore
+keystore.properties
+android/keystore.properties
+
+# Local environment and logs
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
