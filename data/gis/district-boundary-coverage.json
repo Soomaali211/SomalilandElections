@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "targetDistrictCount": 22,
+  "suppliedKml": {
+    "file": "somaliland .kml",
+    "placemarkCount": 18,
+    "officialDistrictMatches": 17,
+    "extraFeatures": [
+      "Laasqoray"
+    ],
+    "officialDistrictsMissing": [
+      "Badhan",
+      "Baligubadle",
+      "Salahlay",
+      "Garadag",
+      "Dhahar"
+    ],
+    "featureNames": [
+      "Zeylac",
+      "Laasqoray",
+      "Ceerigaabo",
+      "Lughaye",
+      "Ceel Afweyn",
+      "Baki",
+      "Borama",
+      "Hargeysa",
+      "Gebiley",
+      "Sheikh",
+      "Burco",
+      "Caynabo",
+      "Owdweyne",
+      "Taleex",
+      "Xudun",
+      "Laas Caanood",
+      "Buuhoodle",
+      "Berbera"
+    ],
+    "coordinateFormat": "KML WGS84 longitude,latitude[,altitude]",
+    "status": "source geometry inspected; not yet imported into app"
+  },
+  "supplementarySource": {
+    "name": "OpenSomaliland / geoBoundaries Somaliland District Boundaries",
+    "sourceYear": 2022,
+    "publishedFeatureCount": 19,
+    "officialDistrictsWithoutPublishedPolygon": [
+      "Salahlay",
+      "Garadag",
+      "Dhahar"
+    ],
+    "license": "CC BY 4.0",
+    "url": "https://opensomaliland.org/dataset/somaliland-district-boundaries",
+    "status": "source verified; GeoJSON not yet vendored into repository"
+  },
+  "intendedCoverage": {
+    "exactPublishedDistricts": 19,
+    "estimatedDistricts": [
+      "Salahlay",
+      "Garadag",
+      "Dhahar"
+    ],
+    "estimatedAccuracyTarget": 0.9,
+    "accuracyVerified": false
+  },
+  "safety": [
+    "Do not treat Laasqoray as one of the 22 districts in the current app registry.",
+    "Do not invent coordinates or claim 90 percent accuracy without independent validation.",
+    "Keep source polygons and estimated polygons distinguishable in metadata and styling.",
+    "Do not replace the existing 22-district SVG map or election dashboard."
+  ]
+}
