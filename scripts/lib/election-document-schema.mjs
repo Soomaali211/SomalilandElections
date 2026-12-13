@@ -3,7 +3,7 @@ import presidential from '../../data/election-registries/2024-presidential.json'
 import politicalParties from '../../data/election-registries/2024-political-parties.json' with { type: 'json' };
 
 export const REGISTRIES = Object.freeze({ districts, presidential, politicalParties });
-export const normalizeLabel = (value) => String(value ?? '').normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').toLocaleLowerCase('en').replace(/[’‘`´]/g, "'").replace(/[^a-z0-9]/g, '');
+export const normalizeLabel = (value) => String(value ?? '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('en').replace(/[’‘`´]/g, "'").replace(/[^a-z0-9]/g, '');
 
 const regionIndex = new Map();
 for (const region of districts.regions) for (const label of [region.id, ...region.aliases]) regionIndex.set(normalizeLabel(label), region.id);
