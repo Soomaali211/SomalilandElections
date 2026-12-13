@@ -12,7 +12,7 @@ OpenSomaliland publishes a geoBoundaries ADM2-derived GeoJSON with 19 features (
 
 Source: https://opensomaliland.org/dataset/somaliland-district-boundaries
 
-The source page and download endpoint were identified, but the file could not be retrieved in this execution. Therefore no GeoJSON was imported and no georeferencing transform has been fitted yet.
+The source page and download endpoint were identified, but the 19-feature GeoJSON bytes were not retrievable in this execution. The user has now supplied the original KML; it contains 18 WGS84 Placemark features. A separate provisional three-feature WGS84 draft has been created from the graticule on the Ministry of Planning NDP II map. It is not a fitted control-point solution and is not validated.
 
 ## Correct next processing sequence
 
@@ -97,3 +97,18 @@ That response contains the resource metadata and download URLs for the GeoJSON a
 https://opensomaliland.org/api-guide
 
 The metadata endpoint was identified, but its JSON response and the underlying GeoJSON bytes were not readable through the current execution tools. This records a reproducible source route without claiming that the geometry has been downloaded.
+
+
+## Provisional WGS84 draft for the three missing districts
+
+A separate file has been added on this review branch:
+
+- `data/gis/estimated-missing-districts.provisional.geojson`
+- Features: Salahlay (Maroodi Jeex), Garadag (Sanaag), Dhahar (Sanaag).
+- CRS: WGS84 / CRS84 longitude-latitude.
+- Source map: Ministry of National Planning and Development, National Development Plan II 2017–2021, map of Somaliland; the map cites Law No. 23/2002.
+- Method: approximate manual digitization from the map's printed longitude/latitude graticule.
+
+**Important:** this is a provisional visual trace, not a 90%-accurate or survey-grade boundary. `confidence_verified` is false and `review_required` is true for all three features. The drafts may overlap the supplied KML's neighbouring polygons because those source polygons include territory not separated in the source. Do not merge these features into the production district layer, run authoritative point-in-polygon attribution, or calculate legal land areas from them until the original-resolution raster, the 19-feature GeoJSON and independent topology/accuracy checks are completed.
+
+The user-confirmed region assignments are retained: Salahlay — Maroodi Jeex; Garadag and Dhahar — Sanaag. The supplied KML has 18 Placemark features, 17 official-name matches, and the extra feature Laasqoray; it does not itself contain these three new boundaries.
