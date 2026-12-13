@@ -64,6 +64,9 @@ jobs:
       - name: Run existing data pipeline tests
         run: npm test
 
+      - name: Validate Android release configuration script
+        run: node --check scripts/configure-android-release.mjs
+
       - name: Prepare existing web app assets
         run: npm run prepare:web
 
