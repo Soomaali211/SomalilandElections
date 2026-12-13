@@ -15,10 +15,10 @@ for (const name of required) {
   if (!process.env[name]) throw new Error(`Missing required environment variable: ${name}`);
 }
 
-if (!/^\\d+\\.\\d+\\.\\d+(?:[+-][0-9A-Za-z.-]+)?$/.test(versionName)) {
+if (!/^\d+\.\d+\.\d+(?:[+-][0-9A-Za-z.-]+)?$/.test(versionName)) {
   throw new Error('ANDROID_VERSION_NAME must be a valid semantic version, such as 6.1.1');
 }
-if (!/^\\d+$/.test(versionCode) || Number(versionCode) < 1) {
+if (!/^\d+$/.test(versionCode) || Number(versionCode) < 1) {
   throw new Error('ANDROID_VERSION_CODE must be a positive integer');
 }
 
