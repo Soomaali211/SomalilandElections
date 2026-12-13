@@ -73,3 +73,15 @@ Reference: https://opensomaliland.org/locations
 ## Current execution decision
 
 Use the repository's existing 22 labelled SVG paths and local district path data as the visual reference layer, and use the six-region registry above for name/region validation. Do not export these local drawing coordinates as GeoJSON or EPSG:4326. The 19-feature GeoJSON download and the original KML coordinate geometry were not retrievable in this execution, so no defensible control-point fit, residual measurement, or WGS84 polygon generation has been completed. The next geometry step remains blocked on access to one of those coordinate-bearing source files.
+
+## Important interpretation of the 19 published polygons
+
+The OpenSomaliland dataset documentation states that the three districts without published polygons have their territory included within neighbouring published district polygons, and that no geometry was redrawn or estimated for the six-region layer. This means the 19-feature dataset is suitable as a sourced reference layer, but it does not provide independently delineated boundaries for all 22 districts.
+
+Consequences for this application:
+- A point-in-polygon result inside territory belonging to Salahlay, Garadag, or Dhahar may currently be attributed to a neighbouring published polygon.
+- Do not present the 19 polygons as verified 22-district coverage.
+- Keep the 22-district names/region registry separate from the 19-feature source geometry.
+- Any future three estimated polygons must be carved or reconstructed only from traceable references, checked for gaps/overlaps, and clearly labelled as estimated; do not simply duplicate or clip neighbouring polygons without evidence.
+
+Reference: https://opensomaliland.org/dataset/somaliland-admin-regions-6
