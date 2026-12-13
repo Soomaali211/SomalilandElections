@@ -54,3 +54,22 @@ https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c97
 This is a country-wide Somalia layer, not the Somaliland-only 19-feature extract. It must not be imported wholesale as the app's Somaliland districts: filter by verified district identity and compare against the OpenSomaliland extract and user KML. The API metadata is evidence of source availability, not evidence that the 118-feature layer is equivalent to the Somaliland dataset.
 
 The download host was inaccessible from the execution environment during this pass, so no source geometry has been copied into the repository. This is why georeferencing and polygon generation remain pending rather than fabricated.
+
+## Six-region district registry cross-check
+
+The OpenSomaliland location catalogue lists the 22-district structure under six regions as follows:
+
+- Awdal: Baki, Borama, Lughaya, Zeila.
+- Maroodi Jeex: Baligubadle, Gabiley, Hargeisa, Salahlay.
+- Sahil: Berbera, Sheikh.
+- Sanaag: Badhan, Dhahar, El Afweyn, Erigavo, Garadag.
+- Sool: Aynabo, Hudun, Las Anod, Taleh.
+- Togdheer: Buhoodle, Burao, Odweyne.
+
+This cross-check preserves the user-confirmed Salahlay, Garadag, and Dhahar region assignments. It is registry metadata only; it does not create or imply missing district polygon coordinates.
+
+Reference: https://opensomaliland.org/locations
+
+## Current execution decision
+
+Use the repository's existing 22 labelled SVG paths and local district path data as the visual reference layer, and use the six-region registry above for name/region validation. Do not export these local drawing coordinates as GeoJSON or EPSG:4326. The 19-feature GeoJSON download and the original KML coordinate geometry were not retrievable in this execution, so no defensible control-point fit, residual measurement, or WGS84 polygon generation has been completed. The next geometry step remains blocked on access to one of those coordinate-bearing source files.
