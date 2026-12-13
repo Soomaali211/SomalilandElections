@@ -62,7 +62,13 @@
     ],
     "estimatedAccuracyTarget": 0.9,
     "accuracyVerified": false,
-    "georeferencedWgs84Coverage": 0
+    "georeferencedWgs84Coverage": 0,
+    "provisionalEstimatedDistricts": [
+      "Salahlay",
+      "Garadag",
+      "Dhahar"
+    ],
+    "provisionalWgs84DraftCount": 3
   },
   "safety": [
     "Do not treat Laasqoray as one of the 22 districts in the current app registry.",
@@ -147,8 +153,10 @@
       "previously inspected user KML coverage summary"
     ],
     "safeUseNow": "visual district reference and region/district registry checks",
-    "wgs84GeometryCreated": false,
-    "reason": "The SVG paths and centers are local drawing coordinates; the 19-feature source GeoJSON and original KML coordinate file are not available as retrievable geometry in this execution. No control-point residual test can be run.",
-    "nextRequired": "Obtain the actual 19-feature GeoJSON or source KML geometry, then fit and independently validate georeferencing before creating estimated polygons."
+    "wgs84GeometryCreated": true,
+    "reason": "A separate provisional three-feature WGS84 draft was digitized approximately from the graticule on the Ministry of Planning NDP II map. It is not a fitted control-point solution and has not passed independent accuracy or topology validation.",
+    "nextRequired": "Obtain the original-resolution map raster and the published 19-feature GeoJSON; redigitize boundary vertices, fit distributed control points, validate residuals, and check adjacency/gaps/overlaps before production use.",
+    "verifiedWgs84GeometryCreated": false,
+    "provisionalGeometryFile": "data/gis/estimated-missing-districts.provisional.geojson"
   }
 }
