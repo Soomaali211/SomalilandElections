@@ -1,6 +1,9 @@
 name: Android debug APK
 
 on:
+  push:
+    branches:
+      - phase-2/android-debug-build
   pull_request:
     branches:
       - phase-1/android-capacitor-foundation
