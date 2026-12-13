@@ -3,14 +3,23 @@
   "version": "6.1.0",
   "private": true,
   "type": "module",
-  "description": "Falanqaynta Doorashooyinka Somaliland — live data pipeline (SLNEC + Wikipedia)",
-  "engines": { "node": ">=20" },
+  "description": "Falanqaynta Doorashooyinka Somaliland — web dashboard and Android app",
+  "engines": { "node": ">=22" },
   "scripts": {
     "update": "node scripts/update-data.mjs",
     "update:wikipedia": "node scripts/update-data.mjs --only=wikipedia",
     "update:slnec": "node scripts/update-data.mjs --only=slnec",
-    "test": "node --test"
+    "test": "node --test",
+    "prepare:web": "node scripts/prepare-web.mjs",
+    "cap:sync": "npm run prepare:web && cap sync android",
+    "android:add": "npm run prepare:web && cap add android",
+    "android:open": "cap open android"
   },
-  "dependencies": {},
-  "devDependencies": {}
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/core": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  }
 }
